@@ -15,7 +15,7 @@ namespace Tyuiu.SpirinIS.Sprint0.Task1.V0
             Console.WriteLine("Hello, World!");
 
             //Объявляем переменные
-            string name = "Даниил";
+            string name = "Даниилл";
             int age = 23;
 
             //Вывод на консоль строку
